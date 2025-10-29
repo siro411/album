@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="album.css">
+
+</head>
+
+<body>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+  <div class="container">
+    <div class="heartbreak container">
+      <h1>Heartbreaker</h1>
+      <h2>G-Dragon</h2>
+      <div class="intro">
+        <p>Heartbreaker is the debut studio album by South Korean rapper G-Dragon. The album's chart-topping single
+          "Heartbreaker" became one of the best selling singles in South Korea of all time, having sold over 4 million
+          copies
+          since its release.</p>
+        <p> Release Date: 8/18/2009
+      </div>
+      <img src="./images/G-Dragon_-_Heartbreaker.jpg" alt="Heartbreaker" width="300" />
+      <h3>Track listing</h3>
+      <ol class="tracklist">
+        <li>A BOY</li>
+        <li>HEARTBREAKER</li>
+        <li>BREATHE</li>
+        <li>BUTTERFLY (Ft. Jin Jung) </li>
+        <li>HELLO (Ft. Sandara Park) </li>
+        <li>GOSSIP MAN (Ft. Kim Gun Mo)</li>
+        <li>KOREAN DREAM (Ft. TAEYANG)</li>
+        <li>THE LEADERS (Ft. CL & Teddy Park)</li>
+        <li>SHE’S GONE (Ft. KUSH)</li>
+        <li>1 YEAR</li>
+      </ol>
+      <br>
+    </div>
+    <div class="match container">
+      <div class="content">
+        <div class="slide">
+          <div class="turn-left">
+            <span class="arrow-left">
+            </span>
+          </div>
+          <ul class="match-list">
+            <li class="match-item">
+              <img src="./images/G-Dragon_-_Übermensch.png" alt="2_25_2025_Album_3rd_u" width="100%">
+
+            </li>
+            <li class="match-item">
+              <img src="./images/G-dragon_Home_sweet_home.jpeg" alt="11_22_2024_Single_hsh" width="100%">
+
+            </li>
+            <li class="match-item">
+              <img src="./images/G-dragon_power.jpg" alt="10_31_2024_Signle_power" width="100%">
+
+            </li>
+
+            <li class="match-item">
+              <img src="./images/G-dragon_kwon_ji_yong.jpg" alt="6_8_2017_ep_kjy" width="100%">
+
+            </li>
+
+            <li class="match-item">
+              <img src="./images/G-DRAGON_japan.jpg" alt="11_27_2013_japan" width="100%">
+
+            </li>
+
+            <li class="match-item">
+              <img src="./images/G-Dragon_-_Coup_D'Etat.jpg" alt="9_13_2013_Album_2nd_cde" width="100%">
+
+            </li>
+
+            <li class="match-item">
+              <img src="./images/G-Dragon_-_One_of_a_Kind.jpg" alt="9_15_2012_ep_ofak" width="100%">
+
+            </li>
+
+            <li class="match-item">
+              <img src="./images/G-dragon_Shine_A_Light.jpg" alt="3_30_2010_Album_sal" width="100%">
+
+            </li>
+          </ul>
+          <div class="turn-right">
+            <span class="arrow-right">
+            </span>
+          </div>
+          <!-- <div class="clearfix">
+
+          </div> -->
+
+        </div>
+        <h2>Other albums of G-Dragon</h2>
+
+
+      </div>
+    </div>
+    <footer>© 2025 Anna YING — All Rights Reserved</footer>
+
+
+  </div>
+
+  <script>
+    $(".match-item").click(function () {
+      $(".match-item-active").prop('class', 'match-item');
+      $(this).prop('class', 'match-item-active')
+    })
+
+    let viewWidth = $(".match-list").width();
+
+    $(".turn-right").click(function () {
+      var list = $(".match-list")
+      if (list.scrollWidth - list.scrollLeft() < viewWidth) {
+        list.animate({ scrollLeft: list.scrollWidth }, 1000)
+      } else {
+        list.animate({ scrollLeft: list.scrollLeft() + viewWidth }, 1000);
+      }
+    });
+    $(".turn-left").click(function () {
+      var list = $(".match-list")
+      if (list.scrollLeft() < viewWidth) {
+        list.animate({ scrollLeft: 0 }, 1000)
+      } else {
+        list.animate({ scrollLeft: list.scrollLeft() - viewWidth }, 1000);
+      }
+    });
+  </script>
+
+</body>
+
+</html>

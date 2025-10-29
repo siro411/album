@@ -1,0 +1,226 @@
+body {
+  background-image: url("./images/background-image.png");
+  color: white;
+  background-attachment: fixed;
+  background-size: cover;
+
+}
+
+
+.heartbreak {
+  background-image: url("./images/black-image.png");
+  background-attachment: local;
+  background-size: cover;
+  background-repeat: repeat-x;
+  margin: 600px 200px 0 200px;
+  font-family: "Lucida Console", "Courier New", monospace;
+  padding: 10px 100px 0 100px;
+  border-radius: 20px;
+}
+
+.heartbreak h1,
+.heartbreak h2,
+.heartbreak h3 {
+  font-family: "Gill Sans", sans-serif;
+
+}
+
+.heartbreak h1 {
+  font-size: 400%;
+  margin-bottom: 10px;
+}
+
+.heartbreak h2 {
+  margin-top: 0;
+}
+
+.heartbreak h3 {
+  text-align: center;
+}
+
+.heartbreak .intro p {
+  /* border-style: dotted dashed solid double; */
+  line-height: 30px;
+  padding: 10px 30px;
+  border: 10px solid;
+  border-image: repeating-linear-gradient(30deg,
+      #66686a,
+      #f3f4f7,
+      #0d0d0d 20px) 30;
+
+}
+
+
+
+ol.tracklist {
+  list-style-position: inside;
+  border-top-style: groove;
+}
+
+ol.tracklist li {
+  color: #D0D2E2;
+  margin: 25px;
+  cursor: pointer;
+  border-collapse: collapse;
+  /* border-bottom: 1mm ridge #eee; */
+
+}
+
+/* img {
+  transition: all 1s ease-in-out;
+}
+
+img:hover {
+  transform: rotate(45deg);
+  opacity: .2;
+} */
+
+/* other albums */
+
+ul li {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.match h2 {
+  display: flex;
+  justify-content: center;
+  margin-top: 0;
+  margin-bottom: 200px;
+  mix-blend-mode: difference;
+}
+
+.match .slide {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin: 40px 200px 0 200px;
+
+}
+
+.match .turn-left,
+.match .turn-right {
+  display: inline-block;
+  vertical-align: middle;
+  width: 80px;
+  /* height: 400px; */
+  cursor: pointer;
+  margin: 0 20px;
+}
+
+.match .turn-left:hover {
+  background: linear-gradient(to left, rgba(96, 110, 122, 0.8), rgba(96, 110, 122, 0));
+}
+
+.match .turn-right:hover {
+  background: linear-gradient(to right, rgba(96, 110, 122, 0.8), rgba(96, 110, 122, 0));
+}
+
+.match .turn-left .arrow-left,
+.match .turn-right .arrow-right {
+  position: relative;
+
+}
+
+.match .turn-left .arrow-left:before {
+  content: '';
+  display: inline-block;
+  width: 50px;
+  height: 10px;
+  transform: skewY(-30deg);
+  background-color: lightgray;
+  position: absolute;
+  top: 100px;
+  left: 15px;
+}
+
+.match .turn-left .arrow-left:after {
+  content: '';
+  display: inline-block;
+  width: 50px;
+  height: 10px;
+  transform: skewY(30deg);
+  background-color: lightgray;
+  position: absolute;
+  top: 130px;
+  left: 15px;
+}
+
+.match .turn-right .arrow-right:before {
+  content: '';
+  display: inline-block;
+  width: 50px;
+  height: 10px;
+  transform: skewY(30deg);
+  background-color: lightgray;
+  position: absolute;
+  top: 100px;
+  left: 15px;
+}
+
+.match .turn-right .arrow-right:after {
+  content: '';
+  display: inline-block;
+  width: 50px;
+  height: 10px;
+  transform: skewY(-30deg);
+  background-color: lightgray;
+  position: absolute;
+  top: 130px;
+  left: 15px;
+}
+
+.match .match-list {
+  width: 100%;
+  /* height: 405px; */
+  padding: 20px 0;
+  vertical-align: middle;
+  display: inline-block;
+  white-space: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.match .match-item {
+  width: 270px;
+  /* height: 405px; */
+  display: inline-block;
+  margin: 0 10px 10px;
+  box-shadow: 0 1px 6px 2px rgba(1, 1, 1, 0.6);
+  border-radius: 2px;
+  border: 2px solid rgba(1, 1, 1, 0.6);
+  transition: all 0.5s;
+  position: relative;
+  cursor: pointer;
+}
+
+.match .match-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 1px 8px 4px rgba(1, 1, 1, 0.8);
+  border: 2px solid rgba(1, 1, 1, 0.8);
+}
+
+.match .match-item-active {
+  width: 270px;
+  transform: scale(1.05);
+  display: inline-block;
+  margin: 0 10px 10px;
+  box-shadow: 0 1px 10px 4px rgba(1, 1, 1, 0.8);
+  border-radius: 2px;
+  border: 2px solid #68d0ff;
+  position: relative;
+  cursor: pointer;
+}
+
+/* footer  */
+footer {
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  position: relative;
+  z-index: 1;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
